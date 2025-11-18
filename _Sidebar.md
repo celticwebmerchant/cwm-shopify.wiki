@@ -1,5 +1,6 @@
-## Pagina blokken
-Pagina blokken zijn elementen die elke pagina kan gebruiken.
+## Pagina elementen
+Pagina blokken zijn elementen die elke pagina kan gebruiken.  
+[Lees alles over pagina elementen](5.-Marketing-blokken)
 
 ## Marketing blokken
 Marketing blokken maken elke pagina, collection en product pagina rijk aan opmaak. 
