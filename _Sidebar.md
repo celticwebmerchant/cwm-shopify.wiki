@@ -1,3 +1,7 @@
+## Thema opties en settings
+Work in progress.  
+[Lees alles over pagina elementen](1.-Theme-configuration)
+
 ## Pagina elementen
 Pagina blokken zijn elementen die elke pagina kan gebruiken.  
 [Lees alles over pagina elementen](2.-Pagina-elementen)
