@@ -1,6 +1,6 @@
 ## Pagina elementen
 Pagina blokken zijn elementen die elke pagina kan gebruiken.  
-[Lees alles over pagina elementen](3.-Pagina-elementen)
+[Lees alles over pagina elementen](3.-Collection-elementen)
 
 ## Product blokken
 Product blokken maken product informatie schaalbaar en herbruikbaar.  
