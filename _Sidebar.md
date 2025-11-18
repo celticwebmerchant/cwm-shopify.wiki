@@ -14,6 +14,6 @@ Product blokken maken product informatie schaalbaar en herbruikbaar.
 Marketing blokken maken elke pagina, collection en product pagina rijk aan opmaak. 
 [Lees alles over marketing blokken](5.-Marketing-blokken)
 
-## MFriendly How-to's
+## Human Friendly How-to's
 Gebruiksvriendelijke documentatie met printscreens en stappen voor elke handeling in de thema editor, en hints naar systeem instellingen. 
 [Lees alles over marketing blokken](6.-How-to)
