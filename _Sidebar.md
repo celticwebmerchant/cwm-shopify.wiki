@@ -1,5 +1,9 @@
 ## Pagina elementen
 Pagina blokken zijn elementen die elke pagina kan gebruiken.  
+[Lees alles over pagina elementen](2.-Pagina-elementen)
+
+## Collection elementen
+Collection elementen zijn elementen specifiek voor collection pagina's voor product overzichten met filters.  
 [Lees alles over pagina elementen](3.-Collection-elementen)
 
 ## Product blokken
