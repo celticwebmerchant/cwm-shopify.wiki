@@ -4,7 +4,7 @@ Pagina blokken zijn elementen die elke pagina kan gebruiken.
 
 ## Product blokken
 Product blokken maken product informatie schaalbaar en herbruikbaar.  
-[Lees alles over product blokken](3.-Pagina-elementen)
+[Lees alles over product blokken](4.-Product-blokken)
 
 ## Marketing blokken
 Marketing blokken maken elke pagina, collection en product pagina rijk aan opmaak. 
