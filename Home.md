@@ -1,4 +1,4 @@
-Welkom bij de Shopify-celticwebmerchant wiki!
+Welkom bij de Shopify - Celtic Webmerchant wiki!
 
 Hierin staat gedocumenteerd hoe het maatwerk thema van CelticWebmerchant voor Shopify kan worden aangepast. Via **het uitklapmenu rechts** bij "Pages" kun je naar de desbetreffende onderdelen klikken.
 
